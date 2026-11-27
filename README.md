@@ -26,6 +26,14 @@ One-click post, page, and WooCommerce product cloning with featured images, taxo
 | Custom Clone Title Prefix, Suffix & Default Status | — | ✅ |
 | Role-Based Cloning Permission Rules | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Duplicate Post WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-duplicate-post` to `/wp-content/plugins/`.
