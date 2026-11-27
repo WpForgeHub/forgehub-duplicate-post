@@ -1,0 +1,80 @@
+.wpfh-dp-wrap {
+	max-width: 960px;
+	color: #0f172a;
+}
+
+.wpfh-dp-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 20px;
+	padding: 20px 24px;
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-left: 4px solid #047857;
+	border-radius: 8px;
+}
+
+.wpfh-dp-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 22px;
+	color: #0f172a;
+}
+
+.wpfh-dp-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 14px;
+}
+
+.wpfh-dp-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.wpfh-dp-badge-free {
+	background: #e2e8f0;
+	color: #0f172a;
+}
+
+.wpfh-dp-badge-pro {
+	background: #047857;
+	color: #ffffff;
+}
+
+.wpfh-dp-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-dp-card h2 {
+	margin-top: 0;
+	font-size: 17px;
+	color: #0f172a;
+}
+
+.wpfh-dp-check {
+	display: block;
+	margin-bottom: 8px;
+	color: #0f172a;
+}
+
+.wpfh-dp-footer-note {
+	margin-top: 16px;
+	color: #334155;
+	font-size: 13px;
+}
+
+.wpfh-dp-footer-note a {
+	color: #047857;
+	font-weight: 600;
+}
