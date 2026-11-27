@@ -220,7 +220,7 @@ class WPFH_DP_Cloner {
 
 		$plugin = WPFH_Duplicate_Post::get_instance();
 		if ( $plugin->get_review_nudge() ) {
-			$plugin->get_review_nudge()->record_action();
+			$plugin->get_review_nudge()->record_success();
 		}
 
 		do_action( 'wpfh_dp_after_clone_post', $new_id, $source, $settings );
